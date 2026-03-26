@@ -1,0 +1,9 @@
+django==4.2.9
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+djangorestframework-simplejwt==5.3.1
+neo4j==5.17.0
+python-dotenv==1.0.1
+Pillow==10.2.0
+requests==2.31.0
+

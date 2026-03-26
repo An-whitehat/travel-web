@@ -1,0 +1,28 @@
+# Backend
+.env
+db.sqlite3
+__pycache__/
+*.pyc
+*.pyo
+venv/
+ENV/
+env/
+.mypy_cache/
+.pytest_cache/
+
+# Frontend
+node_modules/
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+build/
+dist/
+*.log
+.DS_Store
+
+# General
+*.env
+*.env.*
+Thumbs.db

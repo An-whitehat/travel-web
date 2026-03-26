@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\components",
+    "\\src\\components\\PlaceCard",
+    "\\src\\components\\ReviewModal",
+    "\\src\\pages",
+    "\\src\\pages\\Home"
+  ],
+  "SelectedNode": "\\src\\components\\PlaceCard\\index.jsx",
+  "PreviewInSolutionExplorer": false
+}

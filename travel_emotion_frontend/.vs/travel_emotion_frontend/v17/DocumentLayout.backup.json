@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\components\\PlaceCard\\index.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\PlaceCard\\index.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\pages\\Home\\index.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Home\\index.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\api\\services.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\api\\services.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\components\\ReviewModal\\ReviewModal.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\ReviewModal\\ReviewModal.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\.env.development||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.env.development||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\NewFile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NewFile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.jsx",
+              "DocumentMoniker": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\components\\PlaceCard\\index.jsx",
+              "RelativeDocumentMoniker": "src\\components\\PlaceCard\\index.jsx",
+              "ToolTip": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\components\\PlaceCard\\index.jsx",
+              "RelativeToolTip": "src\\components\\PlaceCard\\index.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-03-06T07:24:56.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.jsx",
+              "DocumentMoniker": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\pages\\Home\\index.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Home\\index.jsx",
+              "ToolTip": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\pages\\Home\\index.jsx",
+              "RelativeToolTip": "src\\pages\\Home\\index.jsx",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-03-06T04:39:44.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReviewModal.jsx",
+              "DocumentMoniker": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\components\\ReviewModal\\ReviewModal.jsx",
+              "RelativeDocumentMoniker": "src\\components\\ReviewModal\\ReviewModal.jsx",
+              "ToolTip": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\components\\ReviewModal\\ReviewModal.jsx",
+              "RelativeToolTip": "src\\components\\ReviewModal\\ReviewModal.jsx",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAAALgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-03-06T04:33:11.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NewFile",
+              "DocumentMoniker": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\NewFile",
+              "RelativeDocumentMoniker": "NewFile",
+              "ToolTip": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\NewFile",
+              "RelativeToolTip": "NewFile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-05T02:44:40.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "services.js",
+              "DocumentMoniker": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\api\\services.js",
+              "RelativeDocumentMoniker": "src\\api\\services.js",
+              "ToolTip": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\src\\api\\services.js",
+              "RelativeToolTip": "src\\api\\services.js",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAQwEwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-05T02:07:19.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": ".env.development",
+              "DocumentMoniker": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\.env.development",
+              "RelativeDocumentMoniker": ".env.development",
+              "ToolTip": "D:\\workspace\\neo4j\\nckh\\travel_emotion_frontend\\.env.development",
+              "RelativeToolTip": ".env.development",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-05T01:58:32.39Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
